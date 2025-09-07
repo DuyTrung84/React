@@ -2,7 +2,6 @@
 import { useRoutes } from "react-router-dom";
 
 import { publicRoutes } from "./publicRoutes";
-import PrivateRoute from "./privateRoutes";
 import { lazy, Suspense } from "react";
 import Report from "../pages/Dashboard/Report";
 import AccountStaff from "../pages/Dashboard/AccountStaff";
